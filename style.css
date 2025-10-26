@@ -1,0 +1,82 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #f0f8ff;
+    color: #333;
+    padding: 10px;
+    margin: 0;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #0056b3;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+#formulario-postagem {
+    background-color: white;
+    padding: 15px; /* Padding ajustado */
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+#form-ajuda input, #form-ajuda textarea, #form-ajuda select, #form-ajuda button {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1em;
+}
+
+#form-ajuda button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+#form-ajuda button:hover {
+    background-color: #1e7e34;
+}
+
+.post-card {
+    border-left: 5px solid;
+    padding: 15px;
+    margin-bottom: 15px;
+    background-color: white;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.pedido {
+    border-left-color: #dc3545;
+}
+
+.oferta {
+    border-left-color: #007bff;
+}
+
+.post-card h3 {
+    font-size: 1.1em; /* Ajuste para mobile */
+    word-wrap: break-word; /* Garante que títulos longos não quebrem o layout */
+}
+
+/* Media Query para telas maiores */
+@media (min-width: 600px) {
+    #formulario-postagem {
+        padding: 30px;
+    }
+    .post-card h3 {
+        font-size: 1.3em;
+    }
+}

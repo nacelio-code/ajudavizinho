@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajuda Vizinha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Ajuda Vizinha</h1>
+        <p>Conecte-se com a comunidade: peça ou ofereça uma mão amiga!</p>
+    </header>
+
+    <main>
+        <section id="formulario-postagem">
+            <h2>Postar Ajuda</h2>
+            <form id="form-ajuda">
+                <select id="tipo" required>
+                    <option value="">Selecione o Tipo</option>
+                    <option value="pedido">Preciso de Ajuda (Pedido)</option>
+                    <option value="oferta">Quero Ajudar (Oferta)</option>
+                </select>
+                <input type="text" id="titulo" placeholder="Título (Ex: Preciso de carona)" required>
+                <textarea id="descricao" placeholder="Detalhes (O que você precisa/oferece?)" required></textarea>
+                <input type="text" id="contato" placeholder="Seu Contato (Ex: @seu_insta ou email)" required>
+                <button type="submit">Publicar no Mural</button>
+            </form>
+        </section>
+
+        <section id="mural-avisos">
+            <h2>Mural da Vizinhança</h2>
+            <div id="lista-posts">
+                <p id="sem-posts">Nenhum post ainda. Seja o primeiro!</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
